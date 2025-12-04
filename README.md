@@ -1,6 +1,6 @@
-# Blogging-Site-with-Flask-and-SQLite
+# BlogSphere
 
-This project showcases a blogging webpage named 'BloggingSite'.
+This project showcases a blogging webpage named 'BlogSphere'.
 The BloggingSite uses HTML, CSS and Bootstrap as its frontend and Flask and SQLite as its backend. 
 To run the code, execute the 'run.py' file.
 
